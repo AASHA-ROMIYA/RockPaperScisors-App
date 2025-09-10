@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/RockPaperScisors-App/static/css/main.86164c07.css",
+    "main.js": "/RockPaperScisors-App/static/js/main.767b8566.js",
+    "static/js/453.8b625459.chunk.js": "/RockPaperScisors-App/static/js/453.8b625459.chunk.js",
+    "index.html": "/RockPaperScisors-App/index.html",
+    "main.86164c07.css.map": "/RockPaperScisors-App/static/css/main.86164c07.css.map",
+    "main.767b8566.js.map": "/RockPaperScisors-App/static/js/main.767b8566.js.map",
+    "453.8b625459.chunk.js.map": "/RockPaperScisors-App/static/js/453.8b625459.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.86164c07.css",
+    "static/js/main.767b8566.js"
+  ]
+}
